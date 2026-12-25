@@ -52,3 +52,17 @@ Siga para aprender a ler os sinais da sua instalação. E comenta: aí a luz pis
 
 #chuveiroelétrico #instalaçãoelétrica #segurançaelétrica #energiaelétrica
 
+
+## p27 — 16/02/2027 10:00 — Reels "A luz caiu e voltou 3 vezes?" (cinema, voz Luiz Cláudio, lofi semente 1602) + story 10:15 com o próprio Reels
+
+A luz caiu e voltou três vezes em poucos minutos? Esse vaivém é um dos momentos de maior risco para os aparelhos: quando a energia volta, a tensão pode oscilar, e tudo o que está ligado sente ao mesmo tempo.
+
+O que fazer:
+1. Tire da tomada geladeira, TV, computador e ar-condicionado.
+2. Se a falta continuar, desligue o disjuntor geral.
+3. Quando a luz voltar e ficar estável por alguns minutos, religue um aparelho de cada vez.
+4. Se algum aparelho parar de funcionar, anote a data e o horário, peça o protocolo à distribuidora e não mande consertar antes de registrar o defeito. Fotos, nota fiscal e a peça trocada ajudam a mostrar o que aconteceu.
+
+Siga para saber o que fazer antes de o problema acontecer. E comenta: quantas vezes a luz caiu aí este mês?
+
+#faltadeenergia #aparelhoqueimado #quedadeenergia #energiaelétrica
