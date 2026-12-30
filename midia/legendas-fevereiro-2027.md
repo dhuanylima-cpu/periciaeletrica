@@ -66,3 +66,17 @@ O que fazer:
 Siga para saber o que fazer antes de o problema acontecer. E comenta: quantas vezes a luz caiu aí este mês?
 
 #faltadeenergia #aparelhoqueimado #quedadeenergia #energiaelétrica
+
+## p28 — 20/02/2027 10:00 — Reels "Sua conta subiu 22%? Conte os dias" (editorial, voz Joelma, marimba semente 2002) + story 10:15 com o próprio Reels
+
+Sua conta de luz subiu? Antes de procurar o culpado, conte os dias.
+
+A leitura do medidor não acontece sempre a cada 30 dias. Pela regra da ANEEL (REN 1.000/2021, art. 260), nas casas e pequenos comércios (grupo B) o intervalo entre leituras é de aproximadamente 30 dias, com mínimo de 27 e máximo de 33.
+
+Exemplo ilustrativo: uma casa que gasta 10 kWh por dia fecha 270 kWh num ciclo de 27 dias e 330 kWh num ciclo de 33. Mesma casa, mesmo uso, 22% a mais de kWh.
+
+Como conferir: divida o consumo em kWh pelos dias de leitura informados na fatura e compare essa média por dia com a do mês anterior. Ficou igual? Foi o calendário. Subiu muito? Aí vale investigar.
+
+Siga para entender cada linha da sua conta de luz. E comenta: quantos dias a sua última conta cobrou?
+
+#contadeluz #energiaelétrica #consumidor #medidordeenergia
