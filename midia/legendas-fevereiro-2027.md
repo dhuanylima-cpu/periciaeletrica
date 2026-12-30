@@ -80,3 +80,23 @@ Como conferir: divida o consumo em kWh pelos dias de leitura informados na fatur
 Siga para entender cada linha da sua conta de luz. E comenta: quantos dias a sua última conta cobrou?
 
 #contadeluz #energiaelétrica #consumidor #medidordeenergia
+
+## p29 — 11/01/2027 10:00 — Reels "Ventilador pegando fogo e o disjuntor não desarmou?" (ficha, voz Milton Berger, pulso semente 1101) + story 10:15; substitui o p18, que foi para 24/02
+
+Ventilador pegando fogo e o disjuntor não desarmou? A conta explica.
+
+Um ventilador comum de 130 W puxa cerca de 1 A em 127 V. O disjuntor do circuito costuma ser de 10 A ou mais. Se a hélice trava, o motor esquenta, mas a corrente, em geral, continua abaixo do que faria o disjuntor desarmar. Em muitos modelos, quem deveria cortar é uma peça interna, o protetor térmico. Se ela foi retirada num conserto, essa proteção acabou.
+
+Desligue e leve para avaliação se notar:
+1. Hélice girando pesada.
+2. Barulho diferente.
+3. Cheiro de queimado.
+E tire da tomada antes de limpar.
+
+Com fumaça ou fogo, saia de casa e ligue 193.
+
+Exemplo ilustrativo: a potência varia por modelo; confira a etiqueta do seu.
+
+Siga para cuidar da sua casa sem susto. E comenta: o seu ventilador fica ligado a noite toda?
+
+#ventilador #segurançaelétrica #disjuntor #prevençãodeincêndio
